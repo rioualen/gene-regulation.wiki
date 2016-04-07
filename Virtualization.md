@@ -11,3 +11,4 @@
 
 ## [Puppet](http://puppetlabs.com/)
 
+## IFB cloud (cf dedicated page)
