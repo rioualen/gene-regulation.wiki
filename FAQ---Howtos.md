@@ -8,7 +8,7 @@ Check out these Q & A sites:
 * [Biostars](https://www.biostars.org/)
 * [Biostars Galaxy](https://biostar.usegalaxy.org/)
 
-For problems specific to computing problems:
+For questions related to computing problems:
 
 * [Stack Overflow](http://stackoverflow.com/)
 * [Ask Ubuntu](http://askubuntu.com/)
