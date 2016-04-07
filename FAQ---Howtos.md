@@ -1,6 +1,6 @@
 ## How to...
 
-### Find answers to probably-already-asked question?
+### Find answers to probably-already-asked questions?
 
 Check out these Q & A sites:
 
