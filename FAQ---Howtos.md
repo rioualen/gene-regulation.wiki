@@ -25,7 +25,7 @@ For problems specific to computing problems:
 I've struggled with this one so I'll leave a few notes here: 
 
 * Download page can be found [here](http://compbio.med.harvard.edu/Supplements/ChIP-seq/), better chose version `1.11`.
-* SPP requires the Bioconductor library Rsamtools](https://bioconductor.org/packages/release/bioc/html/Rsamtools.html) to be installed beforehand.
+* SPP requires the Bioconductor library [Rsamtools](https://bioconductor.org/packages/release/bioc/html/Rsamtools.html) to be installed beforehand.
 * Unix packages `gcc` and `libboost` (or equivalents) must be installed. 
 * You can find a few more notes [here](http://seqanswers.com/forums/archive/index.php/t-22653.html)
 * Good luck!
