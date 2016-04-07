@@ -53,3 +53,7 @@ In unix shell:
 wget http://compbio.med.harvard.edu/Supplements/ChIP-seq/spp_1.11.tar.gz
 sudo R CMD INSTALL spp_1.11.tar.gz
 ```
+
+Find the exact size of genomes of model organisms?
+
+* [Link](http://users.rcn.com/jkimball.ma.ultranet/BiologyPages/G/GenomeSizes.html)
