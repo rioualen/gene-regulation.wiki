@@ -20,7 +20,7 @@ For questions related to computing problems:
 
 * [FastQC results interpretation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/)
 
-### Download the SPP peak-caller?
+### Download and install the SPP peak-caller?
 
 I've struggled with this one so I'll leave a few notes here: 
 
