@@ -27,10 +27,11 @@ I've struggled with this one so I'll leave a few notes here:
 * Download page can be found [here](http://compbio.med.harvard.edu/Supplements/ChIP-seq/), better chose version `1.11`.
 * SPP requires the Bioconductor library [Rsamtools](https://bioconductor.org/packages/release/bioc/html/Rsamtools.html) to be installed beforehand.
 * Unix packages `gcc` and `libboost` (or equivalents) must be installed. 
-* You can find a few more notes [here](http://seqanswers.com/forums/archive/index.php/t-22653.html)
+* You can find a few more notes [here](http://seqanswers.com/forums/archive/index.php/t-22653.html).
 * Good luck!
 
 Here's the procedure I use on Ubuntu 14.04:
+
 In unix shell:
 ```
 # unix libraries
@@ -38,12 +39,14 @@ apt-get update
 apt-get -y install r-base
 apt-get -y install libboost-dev zlibc zlib1g-dev
 ```
+
 In R shell:
 ```
 # Rsamtools
 source("http://bioconductor.org/biocLite.R")
 biocLite("Rsamtools")
 ```
+
 In shell:
 ```
 # spp
