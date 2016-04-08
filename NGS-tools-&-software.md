@@ -6,6 +6,8 @@ This list is far from exhaustive. You can find other lists:
 * [ChIP-seq (OmicTools)](http://omictools.com/chip-seq-c1215-p1.html)
 * [ChIP-seq](https://github.com/crazyhottommy/ChIP-seq-analysis)
 
+* Elixir's [Tools and Data Services Registry](https://bio.tools/)
+
 ## Quality assessment
 
 ### FastQC
